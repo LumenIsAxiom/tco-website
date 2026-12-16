@@ -90,7 +90,7 @@ export default function Admin() {
 
     // 2. still no image → ask Roblox for one
     if (!imageUrl && category !== 'Sounds') {
-      const { data } = await supabase.functions.invoke('thumb-roblox', {
+      const { data } = await supabase.functions.invoke('roblox-thumb', {
         body: { category, value },
       })
       imageUrl = data?.imageUrl ?? null
