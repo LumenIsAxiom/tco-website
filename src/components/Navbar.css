@@ -1,0 +1,38 @@
+#Navdiv{
+    background-color: rgba(0, 0, 0, 0.35);
+    margin: 1vh;
+    border-color: var(--dark);
+    border-style: solid;
+    border-radius: 12px;
+
+    display: flex;                    /* new */
+    align-items: center;              /* new */
+    justify-content: space-between;   /* new: tabs left, button right */
+    flex-wrap: wrap;                  /* new: wraps on small screens */
+}
+
+#Linkdiv{
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;                  /* new */
+    gap: 10px;
+}
+
+.link{
+    background-color: var(--green);
+    color: var(--text);
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.link.active{
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+.auth-link{                           /* new */
+    margin: 10px;
+    background-color: transparent;
+    border: 2px solid var(--yellow);
+    color: var(--yellow);
+}

@@ -1,0 +1,23 @@
+.row-buttons {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+}
+
+.admin-list li .row-buttons button {
+  padding: 6px 12px;
+}
+
+.admin button.danger {
+  background: var(--red);
+}
+
+.admin button.secondary {
+  background: transparent;
+  color: var(--text);
+  border: 2px solid var(--green);
+}
+
+.admin-list li.editing {
+  outline: 2px solid var(--yellow);
+}

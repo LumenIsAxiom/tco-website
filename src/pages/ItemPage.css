@@ -1,0 +1,52 @@
+.wiki {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 24px;
+  background: #11331f;
+  border-radius: 16px;
+}
+
+.wiki-back {
+  color: var(--yellow);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.wiki-title {
+  color: var(--yellow);
+  margin: 8px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--green);
+}
+
+/* description left, card right */
+.wiki-body {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.wiki-body .card {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.wiki-main {
+  flex: 1;
+  min-width: 0;
+  font-size: 17px;
+}
+
+.wiki-main li { margin-bottom: 8px; }
+
+.muted { opacity: 0.6; }
+
+.wiki-status { text-align: center; padding: 60px 16px; }
+.wiki-status a { color: var(--yellow); }
+
+/* phones: card on top */
+@media (max-width: 760px) {
+  .wiki-body { flex-direction: column; }
+  .wiki-body .card { width: 100%; }
+}

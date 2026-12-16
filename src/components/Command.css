@@ -1,0 +1,9 @@
+.command {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: ui-monospace, monospace;
+}
+
+.command .cmd { color: var(--text); }
+.command .arg { color: var(--yellow); }
